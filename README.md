@@ -27,7 +27,7 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
-- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.76.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.76.0), 1 day ago) - A collection of Helm charts
+- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([homer-8.40.0](https://github.com/zekker6/helm-charts/releases/tag/homer-8.40.0), today) - A collection of Helm charts
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 5 days ago) - Repository of helm charts
 - [transip/transip-api-php](https://github.com/transip/transip-api-php) ([6.56.2](https://github.com/transip/transip-api-php/releases/tag/6.56.2), 6 days ago) - PHP library for TransIP Rest API
 - [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.2.2](https://github.com/liketrek/TREK/releases/tag/v5.2.2), 1 week ago) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
