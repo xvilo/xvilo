@@ -12,8 +12,8 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### What I've been working on
 
-- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) - Repository of helm charts (6 days ago)
-- [RobinJ1995/totaleBlindheidBot](https://github.com/RobinJ1995/totaleBlindheidBot) - CS:GO group chat Telegram bot (3 weeks ago)
+- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) - Repository of helm charts (1 week ago)
+- [RobinJ1995/totaleBlindheidBot](https://github.com/RobinJ1995/totaleBlindheidBot) - CS:GO group chat Telegram bot (4 weeks ago)
 - [xvilo/claude-code-deskphone](https://github.com/xvilo/claude-code-deskphone) - Call your Claude Code sessions from a real analog desk phone: speak prompts, get called back with spoken answers. Claude Code plugin with Asterisk, whisper.cpp and macOS text-to-speech. (1 month ago)
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) - A2 Racer: De politie slaat terug, decomp (1 month ago)
 - [xvilo/a2-racer-davilex-decomp](https://github.com/xvilo/a2-racer-davilex-decomp) - Decomp of A2 Racer (1 month ago)
@@ -27,8 +27,8 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
-- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([homer-8.40.0](https://github.com/zekker6/helm-charts/releases/tag/homer-8.40.0), 1 day ago) - A collection of Helm charts
-- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 6 days ago) - Repository of helm charts
+- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([homer-8.40.0](https://github.com/zekker6/helm-charts/releases/tag/homer-8.40.0), 2 days ago) - A collection of Helm charts
+- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 1 week ago) - Repository of helm charts
 - [transip/transip-api-php](https://github.com/transip/transip-api-php) ([6.56.2](https://github.com/transip/transip-api-php/releases/tag/6.56.2), 1 week ago) - PHP library for TransIP Rest API
 - [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.2.2](https://github.com/liketrek/TREK/releases/tag/v5.2.2), 1 week ago) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.1-beta.144](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1-beta.144), 3 weeks ago) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
