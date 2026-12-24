@@ -12,8 +12,8 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### What I've been working on
 
-- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (2 days ago)
-- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) - Repository of helm charts (2 weeks ago)
+- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (3 days ago)
+- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) - Repository of helm charts (3 weeks ago)
 - [RobinJ1995/totaleBlindheidBot](https://github.com/RobinJ1995/totaleBlindheidBot) - CS:GO group chat Telegram bot (1 month ago)
 - [xvilo/claude-code-deskphone](https://github.com/xvilo/claude-code-deskphone) - Call your Claude Code sessions from a real analog desk phone: speak prompts, get called back with spoken answers. Claude Code plugin with Asterisk, whisper.cpp and macOS text-to-speech. (1 month ago)
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) - A2 Racer: De politie slaat terug, decomp (2 months ago)
@@ -27,11 +27,10 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
-- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) ([v1.2.1](https://github.com/xvilo/soulseek-rs/releases/tag/v1.2.1), 1 day ago) - 
-- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.82.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.82.0), 2 days ago) - A collection of Helm charts
-- [transip/transip-api-php](https://github.com/transip/transip-api-php) ([6.57.0](https://github.com/transip/transip-api-php/releases/tag/6.57.0), 6 days ago) - PHP library for TransIP Rest API
-- [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.3.0](https://github.com/liketrek/TREK/releases/tag/v5.3.0), 1 week ago) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
-- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 2 weeks ago) - Repository of helm charts
+- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) ([v1.2.1](https://github.com/xvilo/soulseek-rs/releases/tag/v1.2.1), 2 days ago) - 
+- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.82.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.82.0), 3 days ago) - A collection of Helm charts
+- [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.3.0](https://github.com/liketrek/TREK/releases/tag/v5.3.0), 2 weeks ago) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
+- [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 3 weeks ago) - Repository of helm charts
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.1-beta.144](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1-beta.144), 1 month ago) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) ([latest](https://github.com/xvilo/a2-racer-4-davilex-decomp/releases/tag/latest), 2 months ago) - A2 Racer: De politie slaat terug, decomp
 - [xvilo/a2-racer-davilex-decomp](https://github.com/xvilo/a2-racer-davilex-decomp) ([v0.3.0](https://github.com/xvilo/a2-racer-davilex-decomp/releases/tag/v0.3.0), 2 months ago) - Decomp of A2 Racer
