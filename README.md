@@ -12,7 +12,7 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### What I've been working on
 
-- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (1 day ago)
+- [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (today)
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) - Repository of helm charts (3 weeks ago)
 - [RobinJ1995/totaleBlindheidBot](https://github.com/RobinJ1995/totaleBlindheidBot) - CS:GO group chat Telegram bot (1 month ago)
 - [xvilo/claude-code-deskphone](https://github.com/xvilo/claude-code-deskphone) - Call your Claude Code sessions from a real analog desk phone: speak prompts, get called back with spoken answers. Claude Code plugin with Asterisk, whisper.cpp and macOS text-to-speech. (1 month ago)
