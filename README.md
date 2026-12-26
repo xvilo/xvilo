@@ -27,8 +27,9 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
+- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.83.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.83.0), today) - A collection of Helm charts
+- [xvilo/berth](https://github.com/xvilo/berth) ([v0.2.0](https://github.com/xvilo/berth/releases/tag/v0.2.0), today) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository
 - [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) ([latest](https://github.com/xvilo/soulseek-rs/releases/tag/latest), today) - 
-- [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.82.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.82.0), 5 days ago) - A collection of Helm charts
 - [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.3.0](https://github.com/liketrek/TREK/releases/tag/v5.3.0), 2 weeks ago) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 3 weeks ago) - Repository of helm charts
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.1-beta.144](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1-beta.144), 1 month ago) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
