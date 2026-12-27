@@ -27,8 +27,8 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
+- [xvilo/berth](https://github.com/xvilo/berth) ([v0.6.0](https://github.com/xvilo/berth/releases/tag/v0.6.0), today) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository
 - [liketrek/TREK](https://github.com/liketrek/TREK) ([v5.3.1](https://github.com/liketrek/TREK/releases/tag/v5.3.1), today) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in.
-- [xvilo/berth](https://github.com/xvilo/berth) ([v0.5.0](https://github.com/xvilo/berth/releases/tag/v0.5.0), today) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository
 - [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([crowdsec-web-ui-0.83.0](https://github.com/zekker6/helm-charts/releases/tag/crowdsec-web-ui-0.83.0), 1 day ago) - A collection of Helm charts
 - [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) ([latest](https://github.com/xvilo/soulseek-rs/releases/tag/latest), 1 day ago) - 
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 3 weeks ago) - Repository of helm charts
