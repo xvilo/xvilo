@@ -27,7 +27,7 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### My latest contributions
 
-- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.1](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.1), 1 day ago) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
+- [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.2-beta.20](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.2-beta.20), today) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
 - [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([healthchecks-1.27.0](https://github.com/zekker6/helm-charts/releases/tag/healthchecks-1.27.0), 2 days ago) - A collection of Helm charts
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) ([latest](https://github.com/xvilo/a2-racer-4-davilex-decomp/releases/tag/latest), 2 days ago) - A2 Racer: De politie slaat terug, decomp
 - [xvilo/berth](https://github.com/xvilo/berth) ([v0.6.0](https://github.com/xvilo/berth/releases/tag/v0.6.0), 4 days ago) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository
