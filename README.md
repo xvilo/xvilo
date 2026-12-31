@@ -12,6 +12,7 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### What I've been working on
 
+- [xvilo/roomferry](https://github.com/xvilo/roomferry) - Stream PC audio to Sonos: play your computer&#39;s sound on Sonos speakers. Free, open-source tray app for Windows, no driver needed. (today)
 - [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (1 day ago)
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) - A2 Racer: De politie slaat terug, decomp (2 days ago)
 - [xvilo/berth](https://github.com/xvilo/berth) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository (4 days ago)
@@ -21,12 +22,12 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 - [xvilo/a2-racer-davilex-decomp](https://github.com/xvilo/a2-racer-davilex-decomp) - Decomp of A2 Racer (2 months ago)
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry. (2 months ago)
 - [liketrek/TREK](https://github.com/liketrek/TREK) - The most complete open-source travel planner: real-time collaboration, bookings, budgets, packing lists, journals, offline PWA, SSO and an AI-ready MCP server, with planet-wide place search and routing built in. (3 months ago)
-- [xvilo/stonker-backend](https://github.com/xvilo/stonker-backend) -  (4 months ago)
 
 ---
 
 #### My latest contributions
 
+- [xvilo/roomferry](https://github.com/xvilo/roomferry) ([v0.1.0](https://github.com/xvilo/roomferry/releases/tag/v0.1.0), today) - Stream PC audio to Sonos: play your computer&#39;s sound on Sonos speakers. Free, open-source tray app for Windows, no driver needed.
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.2-beta.20](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.2-beta.20), today) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
 - [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([healthchecks-1.27.0](https://github.com/zekker6/helm-charts/releases/tag/healthchecks-1.27.0), 2 days ago) - A collection of Helm charts
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) ([latest](https://github.com/xvilo/a2-racer-4-davilex-decomp/releases/tag/latest), 2 days ago) - A2 Racer: De politie slaat terug, decomp
@@ -36,4 +37,3 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 4 weeks ago) - Repository of helm charts
 - [xvilo/a2-racer-davilex-decomp](https://github.com/xvilo/a2-racer-davilex-decomp) ([v0.3.0](https://github.com/xvilo/a2-racer-davilex-decomp/releases/tag/v0.3.0), 2 months ago) - Decomp of A2 Racer
 - [xvilo/stonker-frontend](https://github.com/xvilo/stonker-frontend) ([v0.3.0](https://github.com/xvilo/stonker-frontend/releases/tag/v0.3.0), 5 months ago) - 
-- [xvilo/stonker-backend](https://github.com/xvilo/stonker-backend) ([v0.2.0-BETA5](https://github.com/xvilo/stonker-backend/releases/tag/v0.2.0-BETA5), 6 months ago) - 
