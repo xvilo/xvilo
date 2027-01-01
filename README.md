@@ -28,7 +28,6 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 #### My latest contributions
 
 - [AprilNEA/OpenLogi](https://github.com/AprilNEA/OpenLogi) ([v0.9.2-beta.332](https://github.com/AprilNEA/OpenLogi/releases/tag/v0.9.2-beta.332), today) - ⚡️A native, local-first alternative to Logitech Options&#43;, written in Rust 🦀 — remap buttons, DPI, and SmartShift over HID&#43;&#43;. No account, no telemetry.
-- [xvilo/roomferry](https://github.com/xvilo/roomferry) ([v0.2.1](https://github.com/xvilo/roomferry/releases/tag/v0.2.1), today) - Stream PC audio to Sonos: play your computer&#39;s sound on Sonos speakers. Free, open-source tray app for Windows, no driver needed.
 - [zekker6/helm-charts](https://github.com/zekker6/helm-charts) ([healthchecks-1.27.0](https://github.com/zekker6/helm-charts/releases/tag/healthchecks-1.27.0), 3 days ago) - A collection of Helm charts
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) ([latest](https://github.com/xvilo/a2-racer-4-davilex-decomp/releases/tag/latest), 3 days ago) - A2 Racer: De politie slaat terug, decomp
 - [xvilo/berth](https://github.com/xvilo/berth) ([v0.6.0](https://github.com/xvilo/berth/releases/tag/v0.6.0), 5 days ago) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository
@@ -37,3 +36,4 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 - [xvilo/helm-charts](https://github.com/xvilo/helm-charts) ([stonker-0.2.0](https://github.com/xvilo/helm-charts/releases/tag/stonker-0.2.0), 4 weeks ago) - Repository of helm charts
 - [xvilo/a2-racer-davilex-decomp](https://github.com/xvilo/a2-racer-davilex-decomp) ([v0.3.0](https://github.com/xvilo/a2-racer-davilex-decomp/releases/tag/v0.3.0), 2 months ago) - Decomp of A2 Racer
 - [xvilo/stonker-frontend](https://github.com/xvilo/stonker-frontend) ([v0.3.0](https://github.com/xvilo/stonker-frontend/releases/tag/v0.3.0), 5 months ago) - 
+- [xvilo/stonker-backend](https://github.com/xvilo/stonker-backend) ([v0.2.0-BETA5](https://github.com/xvilo/stonker-backend/releases/tag/v0.2.0-BETA5), 6 months ago) - 
