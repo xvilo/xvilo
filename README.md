@@ -12,7 +12,7 @@ My name is Sem Schilder. 👋🏻 Currently, I'm working as DevOps/Frontend Deve
 
 #### What I've been working on
 
-- [xvilo/roomferry](https://github.com/xvilo/roomferry) - Stream PC audio to Sonos: play your computer&#39;s sound on Sonos speakers. Free, open-source tray app for Windows, no driver needed. (1 day ago)
+- [xvilo/roomferry](https://github.com/xvilo/roomferry) - Stream PC audio to Sonos: play your computer&#39;s sound on Sonos speakers. Free, open-source tray app for Windows, no driver needed. (today)
 - [xvilo/soulseek-rs](https://github.com/xvilo/soulseek-rs) -  (3 days ago)
 - [xvilo/a2-racer-4-davilex-decomp](https://github.com/xvilo/a2-racer-4-davilex-decomp) - A2 Racer: De politie slaat terug, decomp (4 days ago)
 - [xvilo/berth](https://github.com/xvilo/berth) - Claude Code Remote Control sessions on Kubernetes, one pod per GitHub repository (6 days ago)
